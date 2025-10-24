@@ -1,0 +1,29 @@
+name: grade_calculator
+description: A UI-free grade calculation library using BLoC and optional Hive persistence.
+version: 0.1.0
+publish_to: "none"
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_bloc: ^8.1.4
+  bloc: ^8.1.2
+
+  # Persistence
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.3.2
+# If you plan to run the example/console_example.dart as an executable:
+# executables:
+#   grade_calculator: example/console_example.dart
+
+# Notes:
+# - If you will use Hive with custom classes, annotate them with @HiveType and
+#   generate adapters with: dart run build_runner build
+# - If your project is a Flutter app, add the flutter SDK entry and
+#   uncomment hive_flutter above; then run `flutter pub get`.
+# - After editing pubspec.yaml run: `dart pub get` (or `flutter pub get` for Flutter).
